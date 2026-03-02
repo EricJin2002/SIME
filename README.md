@@ -176,8 +176,7 @@ After the data selection, we re-train the policy using the selected data. This i
 
 ## Running on a Real Robot
 
-To set up the real-world experiments, we use a Flexiv Rizon41 robot arm equipped with a Robotiq 2F-852 gripper. The gripper finger is changed to TPU soft finger3. We set up 2 RealSense D435i4 depth cameras to observe the
-environment, one mounted on the robot wrist and the other fixed on a side perspective. We use a simga.7 haptic interface to teleoperate the robot arm and collect demonstrations.
+To set up the real-world experiments, we use a Flexiv Rizon4 robot arm equipped with a Robotiq 2F-85 gripper. The gripper finger is changed to TPU soft finger. We set up 2 RealSense D435i depth cameras to observe the environment, one mounted on the robot wrist and the other fixed on a side perspective. We use a simga.7 haptic interface to teleoperate the robot arm and collect demonstrations.
 
 To run the real-world experiments, make sure you have the [Flexiv RDK](https://github.com/flexivrobotics/flexiv_rdk), [Sigma SDK](https://www.forcedimension.com/software/sdk), [RealSense SDK](https://pypi.org/project/pyrealsense2/), and [keyboard monitoring library](https://pypi.org/project/pynput/) installed.
 
@@ -218,13 +217,12 @@ Parts of our code are adapted from [Diffusion Policy](https://github.com/real-st
 If you find this code useful, please consider citing our paper.
 
 ```bibtex
-@misc{jin2025sime,
-      title={SIME: Enhancing Policy Self-Improvement with Modal-level Exploration}, 
-      author={Yang Jin and Jun Lv and Wenye Yu and Hongjie Fang and Yong-Lu Li and Cewu Lu},
-      year={2025},
-      eprint={2505.01396},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2505.01396}, 
+@inproceedings{jin2025sime,
+  title={Sime: Enhancing policy self-improvement with modal-level exploration},
+  author={Jin, Yang and Lv, Jun and Yu, Wenye and Fang, Hongjie and Li, Yong-Lu and Lu, Cewu},
+  booktitle={2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  pages={9792--9799},
+  year={2025},
+  organization={IEEE}
 }
 ```
